@@ -29,7 +29,7 @@ A production-ready RAG (Retrieval-Augmented Generation) chatbot built with LangC
 
 ### 1. Clone the repository
 \`\`\`bash
-git clone https://github.com/yourusername/rag-chatbot.git
+git clone https://github.com/Anu01-tech/Rag-chatbot.git
 cd rag-chatbot
 \`\`\`
 
